@@ -1,0 +1,4 @@
+node_modules/
+.env
+# AoC asks that puzzle inputs not be committed publicly
+src/days/**/input.txt
